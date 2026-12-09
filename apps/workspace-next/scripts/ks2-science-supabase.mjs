@@ -110,6 +110,7 @@ select jsonb_build_object('ks2_cases',318,'diagnostic_cases',${diagnosticCases.l
 }
 
 export function integrationSql({ definition = test, answers = fullAnswers } = {}) {
+  const totalPoints = definition.totalPoints;
   const partCount = definition.sections.reduce((n, section) => n + section.questions.length, 0);
   return `-- Every synthetic write is rolled back inside an exception subtransaction.
 create or replace function pg_temp.ks2_setup_integration() returns jsonb language plpgsql as $integration$
@@ -127,10 +128,10 @@ begin
       select * into assignment from public.create_test_assignment('${definition.id}',branch_name);
       if not exists(select 1 from public.get_assignment(assignment.assignment_token) where test_id='${definition.id}' and branch=branch_name) then raise exception 'Assignment lookup failed'; end if;
       result := public.submit_attempt(assignment.assignment_token,jsonb_build_object('fullName','KS2 Setup QA - rolled back','nickname','QA','dateOfBirth','2000-01-01','testDate',current_date),${json(answers)});
-      if (result->>'total')::numeric <> 40 or (result->>'possible')::numeric <> 40 then raise exception 'Submission did not score 40/40: %',result; end if;
+      if (result->>'total')::numeric <> ${totalPoints} or (result->>'possible')::numeric <> ${totalPoints} then raise exception 'Submission did not score ${totalPoints}/${totalPoints}: %',result; end if;
       if (select count(*) from public.attempt_answers where attempt_id=(result->>'attemptId')::uuid) <> ${partCount} then raise exception 'Submission did not store ${partCount} answers'; end if;
       select * into report from public.get_admin_result((result->>'attemptId')::uuid);
-      if report.attempt_id is null or report.branch <> branch_name or report.score_total <> 40 or report.score_possible <> 40 then raise exception 'Admin report verification failed'; end if;
+      if report.attempt_id is null or report.branch <> branch_name or report.score_total <> ${totalPoints} or report.score_possible <> ${totalPoints} then raise exception 'Admin report verification failed'; end if;
       if exists(select 1 from public.get_assignment(assignment.assignment_token)) then raise exception 'Submitted assignment remains available'; end if;
       begin
         perform public.submit_attempt(assignment.assignment_token,jsonb_build_object('fullName','KS2 duplicate QA','nickname','QA','dateOfBirth','2000-01-01'),${json(answers)});
@@ -138,7 +139,7 @@ begin
       exception when others then
         if position('already been used' in sqlerrm)=0 then raise; end if;
       end;
-      summaries := summaries || jsonb_build_array(jsonb_build_object('branch',branch_name,'score',40,'possible',40,'answers',${partCount},'single_use',true,'admin_report',true));
+      summaries := summaries || jsonb_build_array(jsonb_build_object('branch',branch_name,'score',${totalPoints},'possible',${totalPoints},'answers',${partCount},'single_use',true,'admin_report',true));
     end loop;
     raise exception using errcode='ZK001',message='Roll back synthetic KS2 integration rows';
   exception when sqlstate 'ZK001' then null;

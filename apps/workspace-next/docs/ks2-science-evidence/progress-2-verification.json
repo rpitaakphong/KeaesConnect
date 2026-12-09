@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-10",
+  "project": "xomxithihmrikgzkayfd",
+  "migration": "20261210090000_register_ks2_science_progress_test_2",
+  "restored_from": "1cb783048f90d3a3c6128cd32b2d4ead1071d082",
+  "source_audit": {
+    "paper": "https://assets.publishing.service.gov.uk/media/5a81e6f2ed915d74e6234ba0/2016sciencesamplepublicrelease_Test_Booklet_V4.pdf",
+    "mark_scheme": "https://assets.publishing.service.gov.uk/media/5a81fa1fed915d74e3401113/2016sciencesamplepublicrelease_Mark_Scheme_Booklet_V7.pdf",
+    "booklet": "2B",
+    "mark_scheme_printed_pages": "9\u201317",
+    "reviewed_parts": 21,
+    "marks": 22,
+    "changes": [
+      "Restored all four introductions and per-part images",
+      "Flower identification uses labelled regions; Region C is inside the official inner ovary boundary",
+      "Restored James recovering from cowpox before the next-step question",
+      "Re-extracted the complete Jenner portrait, speech and caption",
+      "Preserved both required answers for 1(a) and 3(c), and one mark per correct field in 4(a)(ii)",
+      "4(b) accepts complete numeric equivalents of 98 and rejects malformed or nonfinite input"
+    ]
+  },
+  "scoring": {
+    "browser_cases": 196,
+    "database_cases": 196,
+    "model": 22,
+    "possible": 22,
+    "blanks": 0,
+    "migration_repeatable": true
+  },
+  "database_setup": {
+    "assessment_cases": 450,
+    "branches": [
+      "ram",
+      "ekamai"
+    ],
+    "diagnostic_cases": 21,
+    "integration_rolled_back": true,
+    "legacy_diagrams_verified": 1,
+    "marks": 22,
+    "parts": 21,
+    "preexisting_unchanged": true,
+    "progress_1_cases": 318,
+    "pt2_cases": 196,
+    "spip_cases": 3,
+    "status": "inactive",
+    "test_id": "ks2-science-progress-test-2"
+  },
+  "retained_qa": {
+    "answers": 21,
+    "assignment_closed": true,
+    "attempt_id": "57904491-b6e3-4010-8717-f93a241ce77e",
+    "branch": "ram",
+    "numeric_response": "98.0",
+    "possible": 22,
+    "score": 22,
+    "status": "active",
+    "student": "Progress Test 2 Setup QA 2026-12-10",
+    "origin": "Local review build using a real assignment and the existing live Supabase project",
+    "report_url": "https://keaesconnect.netlify.app/admin/tests/results/57904491-b6e3-4010-8717-f93a241ce77e",
+    "production_report_visually_verified": true,
+    "preexisting_rows_keys_functions_security_unchanged": true
+  },
+  "layout": {
+    "section_views": 12,
+    "distinct_images": 9,
+    "widths": [
+      1280,
+      768,
+      390
+    ],
+    "overflow_or_clipping": false,
+    "flower_keyboard_selection_verified": true,
+    "jenner_rechecked_after_reextraction": true,
+    "details": [
+      {
+        "device": "desktop",
+        "section": 1,
+        "clipped": [],
+        "height": 900,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-ducks.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-ducks.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-mole.png"
+          }
+        ],
+        "overflow": false,
+        "width": 1280
+      },
+      {
+        "device": "desktop",
+        "section": 2,
+        "clipped": [],
+        "height": 900,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-flower-labelled.svg"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-fan.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-seed-table.png"
+          }
+        ],
+        "overflow": false,
+        "width": 1280
+      },
+      {
+        "device": "desktop",
+        "section": 3,
+        "clipped": [],
+        "height": 900,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q3-grass-heads.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q3-plastic-bag.png"
+          }
+        ],
+        "overflow": false,
+        "width": 1280
+      },
+      {
+        "device": "desktop",
+        "section": 4,
+        "clipped": [],
+        "height": 900,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-jenner.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-smallpox-table.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-smallpox-table.png"
+          }
+        ],
+        "overflow": false,
+        "width": 1280
+      },
+      {
+        "device": "tablet",
+        "section": 1,
+        "clipped": [],
+        "height": 1024,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-ducks.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-ducks.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-mole.png"
+          }
+        ],
+        "overflow": false,
+        "width": 768
+      },
+      {
+        "device": "tablet",
+        "section": 2,
+        "clipped": [],
+        "height": 1024,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-flower-labelled.svg"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-fan.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-seed-table.png"
+          }
+        ],
+        "overflow": false,
+        "width": 768
+      },
+      {
+        "device": "tablet",
+        "section": 3,
+        "clipped": [],
+        "height": 1024,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q3-grass-heads.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q3-plastic-bag.png"
+          }
+        ],
+        "overflow": false,
+        "width": 768
+      },
+      {
+        "device": "tablet",
+        "section": 4,
+        "clipped": [],
+        "height": 1024,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-jenner.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-smallpox-table.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-smallpox-table.png"
+          }
+        ],
+        "overflow": false,
+        "width": 768
+      },
+      {
+        "device": "mobile",
+        "section": 1,
+        "clipped": [],
+        "height": 844,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-ducks.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-ducks.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q1-mole.png"
+          }
+        ],
+        "overflow": false,
+        "width": 390
+      },
+      {
+        "device": "mobile",
+        "section": 2,
+        "clipped": [],
+        "height": 844,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-flower-labelled.svg"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-fan.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q2-seed-table.png"
+          }
+        ],
+        "overflow": false,
+        "width": 390
+      },
+      {
+        "device": "mobile",
+        "section": 3,
+        "clipped": [],
+        "height": 844,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q3-grass-heads.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q3-plastic-bag.png"
+          }
+        ],
+        "overflow": false,
+        "width": 390
+      },
+      {
+        "device": "mobile",
+        "section": 4,
+        "clipped": [],
+        "height": 844,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-jenner.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-smallpox-table.png"
+          },
+          {
+            "loaded": true,
+            "src": "/test-assets/ks2-science/progress-test-2/q4-smallpox-table.png"
+          }
+        ],
+        "overflow": false,
+        "width": 390
+      }
+    ]
+  },
+  "checks": {
+    "typecheck": "passed",
+    "lint": "passed",
+    "production_build": "passed",
+    "diagnostic_verifier": "53 questions, 80/80 model score, 21 regressions",
+    "legacy_browser_scoring": "318 Progress Test 1 and 450 Assessment cases",
+    "legacy_database_scoring": "318 Progress Test 1, 450 Assessment, 21 diagnostic, 3 SPIP and 8 numeric cases; existing diagram key probes unchanged",
+    "legacy_branch_integrations": "Ram and Ekamai for both existing 40-mark KS2 tests, rolled back"
+  },
+  "github": {
+    "main_unchanged_at": "088247150eee4bea7db0c31bb7ae87f2e7e183da",
+    "required_approvals": 1,
+    "dismiss_stale_reviews": true,
+    "require_last_push_approval": true,
+    "protections_unchanged": true,
+    "rulesets_unchanged": true,
+    "merge_requires_user_review": true
+  }
+}
