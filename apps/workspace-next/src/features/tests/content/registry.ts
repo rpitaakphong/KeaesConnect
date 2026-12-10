@@ -17,6 +17,8 @@ import { mathOlympiad3 } from "@/features/tests/content/math-olympiad/level-3";
 import { mathOlympiad4 } from "@/features/tests/content/math-olympiad/level-4";
 import { mathOlympiad5 } from "@/features/tests/content/math-olympiad/level-5";
 import { mathOlympiad6 } from "@/features/tests/content/math-olympiad/level-6";
+import { ks2ScienceAssessmentTest } from "@/features/tests/content/ks2-science/assessment-test";
+import { ks2ScienceProgressTest2 } from "@/features/tests/content/ks2-science/progress-test-2";
 import { ks2ScienceProgressTest1 } from "@/features/tests/content/ks2-science/progress-test-1";
 import { ks2ScienceProgressTest2 } from "@/features/tests/content/ks2-science/progress-test-2";
 import { ks2Year3EnglishPreTest } from "@/features/tests/content/ks2-english/year-3-pre-test";
@@ -57,6 +59,8 @@ const tests: Record<string, TestDefinition> = {
   [mathOlympiad4.id]: mathOlympiad4,
   [mathOlympiad5.id]: mathOlympiad5,
   [mathOlympiad6.id]: mathOlympiad6,
+  [ks2ScienceAssessmentTest.id]: ks2ScienceAssessmentTest,
+  [ks2ScienceProgressTest2.id]: ks2ScienceProgressTest2,
   [ks2ScienceProgressTest1.id]: ks2ScienceProgressTest1,
   [ks2ScienceProgressTest2.id]: ks2ScienceProgressTest2,
   [ks2Year3EnglishPreTest.id]: ks2Year3EnglishPreTest,
