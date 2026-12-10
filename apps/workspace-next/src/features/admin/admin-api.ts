@@ -5,6 +5,14 @@ import type { AdminAnswer, AdminPartScore, AdminResult, CatalogTest, TestAssignm
 import type { AssignmentBranch } from "@/features/assignments/branches";
 
 const nextRuntimeTests = new Set([
+  "ks2-year-3-english-pre-test",
+  "ks2-year-4-english-pre-test",
+  "ks2-year-4-english-post-test",
+  "ks2-year-5-english-pre-test",
+  "ks2-year-5-english-post-test",
+  "ks2-year-6-english-pre-test",
+  "ks2-year-6-english-post-test",
+
   "ks2-science-progress-test-2",
   "ks2-science-assessment-test",
   "ks2-science-progress-test-1",
@@ -42,6 +50,14 @@ const nextRuntimeTests = new Set([
 ]);
 
 const builtinTests: CatalogTest[] = [
+  { id: "ks2-year-3-english-pre-test", title: "KS2 Year 3 English Pre-Test", subject: "English", level: "Key Stage 2 · Year 3", status: "inactive", totalPoints: 20, appPath: "/tests/ks2-year-3-english-pre-test/start", runtime: "next-shared-engine" },
+  { id: "ks2-year-4-english-pre-test", title: "KS2 Year 4 English Pre-Test", subject: "English", level: "Key Stage 2 · Year 4", status: "inactive", totalPoints: 25, appPath: "/tests/ks2-year-4-english-pre-test/start", runtime: "next-shared-engine" },
+  { id: "ks2-year-4-english-post-test", title: "KS2 Year 4 English Post-Test", subject: "English", level: "Key Stage 2 · Year 4", status: "inactive", totalPoints: 25, appPath: "/tests/ks2-year-4-english-post-test/start", runtime: "next-shared-engine" },
+  { id: "ks2-year-5-english-pre-test", title: "KS2 Year 5 English Pre-Test", subject: "English", level: "Key Stage 2 · Year 5", status: "inactive", totalPoints: 28, appPath: "/tests/ks2-year-5-english-pre-test/start", runtime: "next-shared-engine" },
+  { id: "ks2-year-5-english-post-test", title: "KS2 Year 5 English Post-Test", subject: "English", level: "Key Stage 2 · Year 5", status: "inactive", totalPoints: 28, appPath: "/tests/ks2-year-5-english-post-test/start", runtime: "next-shared-engine" },
+  { id: "ks2-year-6-english-pre-test", title: "KS2 Year 6 English Pre-Test", subject: "English", level: "Key Stage 2 · Year 6", status: "inactive", totalPoints: 23, appPath: "/tests/ks2-year-6-english-pre-test/start", runtime: "next-shared-engine" },
+  { id: "ks2-year-6-english-post-test", title: "KS2 Year 6 English Post-Test", subject: "English", level: "Key Stage 2 · Year 6", status: "inactive", totalPoints: 23, appPath: "/tests/ks2-year-6-english-post-test/start", runtime: "next-shared-engine" },
+
   { id: "ks2-science-progress-test-2", title: "Key Stage 2 Science Progress Test 2", subject: "Science", level: "Key Stage 2", status: "inactive", totalPoints: 22, appPath: "/tests/ks2-science-progress-test-2/start", runtime: "next-shared-engine" },
   { id: "ks2-science-assessment-test", title: "Key Stage 2 Science Assessment Test", subject: "Science", level: "Key Stage 2", status: "inactive", totalPoints: 40, appPath: "/tests/ks2-science-assessment-test/start", runtime: "next-shared-engine" },
   { id: "ks2-science-progress-test-1", title: "Key Stage 2 Science Progress Test 1", subject: "Science", level: "Key Stage 2", status: "inactive", totalPoints: 40, appPath: "/tests/ks2-science-progress-test-1/start", runtime: "next-shared-engine" },
