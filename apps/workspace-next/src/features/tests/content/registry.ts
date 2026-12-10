@@ -20,7 +20,6 @@ import { mathOlympiad6 } from "@/features/tests/content/math-olympiad/level-6";
 import { ks2ScienceAssessmentTest } from "@/features/tests/content/ks2-science/assessment-test";
 import { ks2ScienceProgressTest2 } from "@/features/tests/content/ks2-science/progress-test-2";
 import { ks2ScienceProgressTest1 } from "@/features/tests/content/ks2-science/progress-test-1";
-import { ks2ScienceProgressTest2 } from "@/features/tests/content/ks2-science/progress-test-2";
 import { ks2Year3EnglishPreTest } from "@/features/tests/content/ks2-english/year-3-pre-test";
 import { ks2Year4EnglishPostTest, ks2Year4EnglishPreTest } from "@/features/tests/content/ks2-english/year-4";
 import { ks2Year5EnglishPostTest, ks2Year5EnglishPreTest } from "@/features/tests/content/ks2-english/year-5";
@@ -62,7 +61,6 @@ const tests: Record<string, TestDefinition> = {
   [ks2ScienceAssessmentTest.id]: ks2ScienceAssessmentTest,
   [ks2ScienceProgressTest2.id]: ks2ScienceProgressTest2,
   [ks2ScienceProgressTest1.id]: ks2ScienceProgressTest1,
-  [ks2ScienceProgressTest2.id]: ks2ScienceProgressTest2,
   [ks2Year3EnglishPreTest.id]: ks2Year3EnglishPreTest,
   [ks2Year4EnglishPreTest.id]: ks2Year4EnglishPreTest,
   [ks2Year4EnglishPostTest.id]: ks2Year4EnglishPostTest,

@@ -1,0 +1,1043 @@
+{
+  "date": "2026-12-10",
+  "project": "xomxithihmrikgzkayfd",
+  "pr": 12,
+  "migration": "20261210100000_register_reviewed_ks2_english_tests",
+  "question_audit": {
+    "papers": 7,
+    "questions": 140,
+    "marks": 172,
+    "original_papers_available": false,
+    "scope": "Independently checked the supplied digital questions and proposed keys. Original paper-to-digital fidelity has not been verified because source papers and official answer keys were not supplied.",
+    "reference_standards": [
+      "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+      "https://dictionary.cambridge.org/grammar/british-grammar/modal-verbs"
+    ],
+    "changes": [
+      "Clarified Year 3 prefix meaning, causal conjunction, tunnel preposition and comma-list questions; included common valid synonyms",
+      "Clarified Year 4 breathe spelling, negative prefix and singular/plural possessive context",
+      "Replaced an unsuitable Year 5 opinion example and qualified fact statements",
+      "Replaced nonsensical Year 6 homophone sentences with coherent correction tasks",
+      "Distinguished present and past inability in Year 6 modal questions",
+      "Preserved spelling, apostrophes, direct speech, capitalization and punctuation where assessed; smart/straight quotes and Unicode whitespace agree",
+      "Displayed partial credit explicitly and kept Year 4 word/correction pairs together"
+    ]
+  },
+  "database_setup": {
+    "assessment_cases": 450,
+    "branch_checks": 14,
+    "diagnostic_cases": 21,
+    "english_cases": 1801,
+    "marks": 172,
+    "normalizer_probes": 8262,
+    "numeric_cases": 8,
+    "papers": 7,
+    "preexisting_unchanged": true,
+    "progress_1_cases": 318,
+    "progress_2_cases": 196,
+    "questions": 140,
+    "spip_cases": 3,
+    "status": "inactive",
+    "synthetic_integrations_rolled_back": true
+  },
+  "retained_qa": {
+    "active_tests": 7,
+    "reports": [
+      {
+        "answers": 20,
+        "assignment_closed": true,
+        "attempt_id": "e50231aa-7b10-4849-8f57-f2942ecc840f",
+        "branch": "ram",
+        "possible": 20,
+        "report_url": "https://keaesconnect.netlify.app/admin/tests/results/e50231aa-7b10-4849-8f57-f2942ecc840f",
+        "score": 20,
+        "test_id": "ks2-year-3-english-pre-test"
+      },
+      {
+        "answers": 20,
+        "assignment_closed": true,
+        "attempt_id": "f2f2fed8-85a7-4c12-9756-358b03f949e5",
+        "branch": "ram",
+        "possible": 25,
+        "report_url": "https://keaesconnect.netlify.app/admin/tests/results/f2f2fed8-85a7-4c12-9756-358b03f949e5",
+        "score": 25,
+        "test_id": "ks2-year-4-english-post-test"
+      },
+      {
+        "answers": 20,
+        "assignment_closed": true,
+        "attempt_id": "8fd4aba9-6ed1-443d-9cd2-f47eadb999c8",
+        "branch": "ekamai",
+        "possible": 25,
+        "report_url": "https://keaesconnect.netlify.app/admin/tests/results/8fd4aba9-6ed1-443d-9cd2-f47eadb999c8",
+        "score": 25,
+        "test_id": "ks2-year-4-english-pre-test"
+      },
+      {
+        "answers": 20,
+        "assignment_closed": true,
+        "attempt_id": "9e2b6bbd-c475-4572-abf8-e0be851b2144",
+        "branch": "ram",
+        "possible": 28,
+        "report_url": "https://keaesconnect.netlify.app/admin/tests/results/9e2b6bbd-c475-4572-abf8-e0be851b2144",
+        "score": 28,
+        "test_id": "ks2-year-5-english-post-test"
+      },
+      {
+        "answers": 20,
+        "assignment_closed": true,
+        "attempt_id": "f8feaf7d-4cb2-4ced-b1c6-e71af67ee1d2",
+        "branch": "ekamai",
+        "possible": 28,
+        "report_url": "https://keaesconnect.netlify.app/admin/tests/results/f8feaf7d-4cb2-4ced-b1c6-e71af67ee1d2",
+        "score": 28,
+        "test_id": "ks2-year-5-english-pre-test"
+      },
+      {
+        "answers": 20,
+        "assignment_closed": true,
+        "attempt_id": "82085f62-ac59-4ad7-994e-bb5972a2e8ea",
+        "branch": "ram",
+        "possible": 23,
+        "report_url": "https://keaesconnect.netlify.app/admin/tests/results/82085f62-ac59-4ad7-994e-bb5972a2e8ea",
+        "score": 23,
+        "test_id": "ks2-year-6-english-post-test"
+      },
+      {
+        "answers": 20,
+        "assignment_closed": true,
+        "attempt_id": "81c10630-10f3-4c09-b6c0-d77276dd4ec6",
+        "branch": "ekamai",
+        "possible": 23,
+        "report_url": "https://keaesconnect.netlify.app/admin/tests/results/81c10630-10f3-4c09-b6c0-d77276dd4ec6",
+        "score": 23,
+        "test_id": "ks2-year-6-english-pre-test"
+      }
+    ]
+  },
+  "preexisting_data_keys_staff_permissions_policies_grants_unchanged": true,
+  "other_public_functions_unchanged": true,
+  "normalizer_change": "Only opt-in englishText and englishExact branches added; existing branches unchanged",
+  "legacy_keys_using_english_modes": 0,
+  "legacy_normalization_checks": 8262,
+  "migration_checks": {
+    "targeted_repeatable": true,
+    "activation_preserved_on_rerun": true,
+    "original_three_migrations_then_final_migration_pass_locally": true,
+    "full_schema_not_applied_live": true
+  },
+  "catalog_checks": {
+    "seven_active_db_rows_listed": true,
+    "inactive_status_preserved": true,
+    "offline_fallback_inactive": true,
+    "unknown_test_excluded": true
+  },
+  "layout": {
+    "views": 87,
+    "widths": [
+      1280,
+      768,
+      390
+    ],
+    "overflow_or_clipping": false,
+    "details": [
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part1",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part2",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part3",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part4",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part5",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part1",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part2",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part3",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part4",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part5",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part1",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part2",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part3",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part4",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-3-english-pre-test",
+        "section": "part5",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part1",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part2",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part3",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part4",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part1",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part2",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part3",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part4",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part1",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part2",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part3",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "section": "part4",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part1",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part2",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part3",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part4",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part1",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part2",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part3",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part4",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part1",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part2",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part3",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "section": "part4",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part1",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part2",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part3",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part4",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part1",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part2",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part3",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part4",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part1",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part2",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part3",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-pre-test",
+        "section": "part4",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part1",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part2",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part3",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part4",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part1",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part2",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part3",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part4",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part1",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part2",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part3",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-5-english-post-test",
+        "section": "part4",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part1",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part2",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part3",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part4",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part1",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part2",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part3",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part4",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part1",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part2",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part3",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-pre-test",
+        "section": "part4",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part1",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part2",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part3",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part4",
+        "device": "desktop",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 1280
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part1",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part2",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part3",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part4",
+        "device": "tablet",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 768
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part1",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part2",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part3",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      },
+      {
+        "testId": "ks2-year-6-english-post-test",
+        "section": "part4",
+        "device": "mobile",
+        "clipped": [],
+        "overflow": false,
+        "spellcheckDisabled": true,
+        "width": 390
+      }
+    ],
+    "pair_layout_rechecks": [
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "device": "desktop",
+        "columns": "435px 435px",
+        "overflow": false
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "device": "tablet",
+        "columns": "309px 309px",
+        "overflow": false
+      },
+      {
+        "testId": "ks2-year-4-english-pre-test",
+        "device": "mobile",
+        "columns": "292px",
+        "overflow": false
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "device": "desktop",
+        "columns": "435px 435px",
+        "overflow": false
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "device": "tablet",
+        "columns": "309px 309px",
+        "overflow": false
+      },
+      {
+        "testId": "ks2-year-4-english-post-test",
+        "device": "mobile",
+        "columns": "292px",
+        "overflow": false
+      }
+    ]
+  },
+  "interactions": {
+    "timerBefore": "29:43 left",
+    "timerAfter": "29:43 left",
+    "timerDidNotRestart": true,
+    "answerRecovered": true,
+    "keyboardArrowSelection": true,
+    "oneRadioGroupPerField": true,
+    "partialCreditScore": "2/25",
+    "spellingCredit": "1/3",
+    "apostrophesRequired": true,
+    "resultRecoveredAfterReload": true,
+    "answerInputsAfterSubmit": 0,
+    "correctionsMobileOverflow": false
+  },
+  "live_browser_qa": [
+    {
+      "testId": "ks2-year-3-english-pre-test",
+      "branch": "ram",
+      "score": "Score: 20/20 (100%)",
+      "expected": 20
+    },
+    {
+      "testId": "ks2-year-4-english-pre-test",
+      "branch": "ekamai",
+      "score": "Score: 25/25 (100%)",
+      "expected": 25
+    },
+    {
+      "testId": "ks2-year-4-english-post-test",
+      "branch": "ram",
+      "score": "Score: 25/25 (100%)",
+      "expected": 25
+    },
+    {
+      "testId": "ks2-year-5-english-pre-test",
+      "branch": "ekamai",
+      "score": "Score: 28/28 (100%)",
+      "expected": 28
+    },
+    {
+      "testId": "ks2-year-5-english-post-test",
+      "branch": "ram",
+      "score": "Score: 28/28 (100%)",
+      "expected": 28
+    },
+    {
+      "testId": "ks2-year-6-english-pre-test",
+      "branch": "ekamai",
+      "score": "Score: 23/23 (100%)",
+      "expected": 23
+    },
+    {
+      "testId": "ks2-year-6-english-post-test",
+      "branch": "ram",
+      "score": "Score: 23/23 (100%)",
+      "expected": 23
+    }
+  ],
+  "checks": {
+    "typecheck": "passed",
+    "lint": "passed",
+    "production_build": "passed",
+    "scoring_cases": 1801,
+    "all_model_marks": 172,
+    "blank_marks": 0,
+    "diagnostic": "53 questions, 80/80, 21 regressions",
+    "legacy_database": "318 Progress Test 1, 450 Assessment, 196 Progress Test 2, 21 diagnostic, 3 SPIP and 8 numeric cases passed"
+  },
+  "github": {
+    "base_main": "63b1a53510cbf6304d9f7dca94b251ed81f901d1",
+    "leave_open": true,
+    "approval_rules_unchanged": true,
+    "required_approvals": 1,
+    "dismiss_stale_reviews": true,
+    "require_last_push_approval": true
+  }
+}

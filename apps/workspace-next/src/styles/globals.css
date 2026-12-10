@@ -2245,6 +2245,16 @@ tr:last-child td { border-bottom: 0; }
 .compact-lines {
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
 }
+.question-ks2-y4-eng-pre-q14 .field-grid,
+.question-ks2-y4-eng-post-q14 .field-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 600px) {
+  .question-ks2-y4-eng-pre-q14 .field-grid,
+  .question-ks2-y4-eng-post-q14 .field-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .math-rank-row {
   display: grid;
   gap: 8px;

@@ -11,7 +11,7 @@ const factOrOpinion = ["opinion", "fact"];
 
 export const ks2Year5EnglishPreTest = defineUpperKs2(5, "pre", ({ text, single, multi }) => [
   text(1, "Write the root word for unlikely, dislike and likely.", "like"),
-  single(2, "Choose the prefix that completes ___respect.", prefixes, "dis"),
+  single(2, "Choose the prefix that makes a word meaning lack of respect: ___respect.", prefixes, "dis"),
   text(3, "Write the missing prefix in ___scope. The completed word means something used to view very small objects.", "micro"),
   text(4, "Add a suffix to sad to complete the sentence. It was the ___ I had ever felt.", "saddest"),
   multi(5, "Use night and knight to complete the sentence. The brave ___ galloped on his horse through the ___.", [
@@ -23,8 +23,8 @@ export const ks2Year5EnglishPreTest = defineUpperKs2(5, "pre", ({ text, single, 
   multi(9, "Complete the definitions. Facts are ___ pieces of information and opinions are based on ___ thoughts and feelings.", [
     field("Facts are…", "true", ["false", "true"]), field("Opinions are based on…", "personal", ["true", "personal"]),
   ]),
-  multi(10, "Label each clause as fact or opinion. Dogs have four legs, and they are delicious.", [
-    field("Dogs have four legs", "fact", factOrOpinion), field("They are delicious", "opinion", factOrOpinion),
+  multi(10, "Label each clause as fact or opinion. Most dogs have four legs, and they are wonderful pets.", [
+    field("Most dogs have four legs", "fact", factOrOpinion), field("They are wonderful pets", "opinion", factOrOpinion),
   ]),
   multi(11, "Choose the correct prefix for each word.", [
     field("___logical", "il", negativePrefixes), field("___regular", "ir", negativePrefixes), field("___visible", "in", negativePrefixes),
@@ -65,8 +65,8 @@ export const ks2Year5EnglishPostTest = defineUpperKs2(5, "post", ({ text, single
   multi(9, "Complete the definitions. Facts are ___ pieces of information and opinions are based on ___ thoughts and feelings.", [
     field("Facts are…", "true", ["false", "true"]), field("Opinions are based on…", "personal", ["true", "personal"]),
   ]),
-  multi(10, "Label each clause as fact or opinion. Monkeys live in trees, and they are cute.", [
-    field("Monkeys live in trees", "fact", factOrOpinion), field("They are cute", "opinion", factOrOpinion),
+  multi(10, "Label each clause as fact or opinion. Some monkeys live in trees, and they are cute.", [
+    field("Some monkeys live in trees", "fact", factOrOpinion), field("They are cute", "opinion", factOrOpinion),
   ]),
   multi(11, "Choose the correct prefix for each word.", [
     field("___literate", "il", negativePrefixes), field("___replaceable", "ir", negativePrefixes), field("___active", "in", negativePrefixes),

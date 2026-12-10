@@ -72,8 +72,8 @@ function fields(
 }
 
 const questions: TestQuestion[] = [
-  text(1, "Write a synonym for the underlined word. The boys were ravenous because they missed breakfast.", ["hungry", "starving", "famished"], { target: "ravenous" }),
-  text(2, "Write the meaning of the underlined word with a prefix. It is impossible to live on the moon.", ["not possible"], { target: "impossible" }),
+  text(1, "Write a synonym for the underlined word. The boys were ravenous because they missed breakfast.", ["hungry", "starving", "famished", "very hungry", "extremely hungry"], { target: "ravenous" }),
+  text(2, "Write the meaning of the prefix im- in the underlined word. The task seemed impossible.", ["not"], { target: "impossible" }),
   text(3, "Change the underlined adjective to an adverb by adding a suffix. The hungry boy ate his lunch.", ["hungrily"], { target: "hungry" }),
   single(4, "Select the correct homophone. The weather / whether was perfect for a picnic.", ["weather", "whether"], "weather"),
   single(5, "Select the misspelled word. The shirt cost fourty dollars because it was satin.", ["The", "shirt", "cost", "fourty", "dollars", "because", "it", "was", "satin"], "fourty"),
@@ -98,20 +98,20 @@ const questions: TestQuestion[] = [
   fields(11, "Write the three main parts of a story in order.",
     [{ id: "first", label: "First part" }, { id: "second", label: "Second part" }, { id: "third", label: "Third part" }],
     [part("first", ["beginning"]), part("second", ["middle"]), part("third", ["end"])], "beginning, middle, end"),
-  fields(12, "Correct the spelling and punctuation mistakes. I couldnt carry the heavey box.",
+  fields(12, "Correct the spelling and punctuation mistakes in sentence order. I couldnt carry the heavey box.",
     [{ id: "first", label: "First correction" }, { id: "second", label: "Second correction" }],
     [part("first", ["couldn’t"]), part("second", ["heavy"])], "couldn’t, heavy"),
   text(13, "Rewrite the sentence and correct the punctuation and capitalization mistakes. The family went to paris on their holiday", ["The family went to Paris on their holiday."], { exact: true }),
-  text(14, "Write the correct conjunction in the blank. My mom was angry ___ I broke her vase.", ["because"]),
+  text(14, "Write a conjunction that gives the reason. My mom was angry ___ I broke her vase.", ["because", "since", "as"]),
   single(15, "Select the verb. The boys played football in the park.", ["The", "boys", "played", "football", "in", "the", "park"], "played"),
   single(16, "Complete the sentence using has or have. The birds ___ been singing all morning.", ["has", "have"], "have"),
   single(17, "Select the common noun. He walked along the river.", ["He", "walked", "along", "the", "river"], "river"),
-  text(18, "Complete the sentence with a preposition. The train rushed ___ the tunnel.", ["into", "through"]),
+  text(18, "The train entered one end of the tunnel and came out of the other. Complete the sentence with a preposition. The train rushed ___ the tunnel.", ["through"]),
   text(19, "Rewrite the sentence with speech marks to show direct speech. Stop that! shouted Jacob.",
     ["“Stop that!” shouted Jacob.", "‘Stop that!’ shouted Jacob."], { exact: true, display: "“Stop that!” shouted Jacob." }),
-  multiple(20, "Select where the commas belong. The girl has long curly black hair.",
-    ["The", "girl", "has", "long", "curly", "black", "hair"].map((value) => choice(value, `After “${value}”`)),
-    ["long", "curly"], "The girl has long, curly, black hair."),
+  multiple(20, "Select where the TWO required commas belong in this list. We bought apples oranges pears and bananas.",
+    ["We", "bought", "apples", "oranges", "pears", "and", "bananas"].map((value) => choice(value, `After “${value}”`)),
+    ["apples", "oranges"], "We bought apples, oranges, pears and bananas."),
 ];
 
 export const ks2Year3EnglishPreTest: TestDefinition = {

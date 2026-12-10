@@ -4,13 +4,14 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "next dev",
-    "build": "npm run verify:ks2-science && next build",
+    "build": "npm run verify:ks2-science && npm run verify:ks2-english && next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "smoke:active-tests": "node scripts/smoke-active-tests.mjs",
     "smoke:english-grader": "node scripts/smoke-english-grader.mjs",
-    "verify:ks2-science": "node scripts/verify-ks2-science.mjs && node scripts/ks2-science-supabase.mjs --check && node scripts/verify-ks2-assessment.mjs && node scripts/ks2-assessment-supabase.mjs --check && node scripts/verify-ks2-progress-2.mjs && node scripts/ks2-progress-2-supabase.mjs --check"
+    "verify:ks2-science": "node scripts/verify-ks2-science.mjs && node scripts/ks2-science-supabase.mjs --check && node scripts/verify-ks2-assessment.mjs && node scripts/ks2-assessment-supabase.mjs --check && node scripts/verify-ks2-progress-2.mjs && node scripts/ks2-progress-2-supabase.mjs --check",
+    "verify:ks2-english": "node scripts/verify-ks2-english.mjs && node scripts/ks2-english-supabase.mjs --check"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.4",

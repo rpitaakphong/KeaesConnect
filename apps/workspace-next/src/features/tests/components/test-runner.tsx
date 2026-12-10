@@ -596,6 +596,8 @@ function ReviewPanel({
 }
 
 type DiagnosticResultRow = {
+  score?: number;
+  possible?: number;
   questionId?: string;
   correct?: boolean;
   correctAnswer?: string;
@@ -638,10 +640,11 @@ function AnswerReviewResults({ result, test }: { result: SubmitResult; test: Tes
             <section className={`diagnostic-result ${correct ? "is-correct" : "is-incorrect"}`} key={question.id}>
               <div className="diagnostic-result-heading">
                 <h3>Question {question.number}: {question.prompt}</h3>
-                <strong className="diagnostic-verdict">{correct ? "Correct" : "Incorrect"}</strong>
+                <strong className="diagnostic-verdict">{showsScore && Number(row?.score) > 0 && !correct ? "Partly correct" : correct ? "Correct" : "Incorrect"}</strong>
               </div>
               <dl className="diagnostic-answer-comparison">
                 <div><dt>Your answer</dt><dd>{row?.response?.trim() || "No answer"}</dd></div>
+                {showsScore ? <div><dt>Marks</dt><dd>{row?.score ?? 0}/{row?.possible ?? question.points}</dd></div> : null}
                 <div><dt>Correct answer</dt><dd>{row?.correctAnswer || question.grading?.display || "See the explanation"}</dd></div>
               </dl>
               {!showsScore ? (

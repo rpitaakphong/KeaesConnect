@@ -737,7 +737,7 @@ function matchesKeywords(value: string, keywordGroups: string[][]) {
 
 function normalize(value: string, mode: AnswerPart["normalizer"] = "text") {
   if (mode === "englishExact" || mode === "englishText") {
-    const text = value.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[ \t\r\n\f\v]+/g, " ").trim();
+    const text = value.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[\s\u0085]+/gu, " ").trim();
     return mode === "englishExact" ? text : text.toLowerCase();
   }
   const clean = String(value || "")

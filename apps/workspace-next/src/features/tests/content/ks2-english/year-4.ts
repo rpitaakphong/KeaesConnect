@@ -130,8 +130,8 @@ export const ks2Year4EnglishPreTest = definePaper("pre", ({ text, single, gaps, 
   text(1, "Use the prefix inter to make a word and complete the sentence. The Olympics are an ___ competition.", ["international"]),
   text(2, "Add a suffix to turn the verb inform into a noun. Write the new word.", ["information"]),
   single(3, "Choose the correct word. Anna loves the ___ of the waves lapping at her feet.", ["information", "sensation", "preparation"], "sensation"),
-  single(4, "Choose the best exception word. I love to ___ in the fresh air at the seaside.", ["smell", "breathe", "inhale"], "breathe"),
-  text(5, "Write the prefix that completes the sentence. My bedroom is very ___organized.", ["dis"]),
+  single(4, "Choose the correct spelling of the verb meaning to take air into and out of the lungs.", ["breath", "breathe", "brethe"], "breathe"),
+  text(5, "Write the prefix that makes agree mean the opposite. I ___agree with the plan.", ["dis"]),
   text(6, "Unscramble pihpayl to complete the sentence with an adverb. The children played ___ in the park.", ["happily"]),
   text(7, "Add a suffix to turn the verb submit into a noun. Write the new word.", ["submission"]),
   single(8, "Choose the correct homophone. The dog likes to ___ its bones in the garden.", ["berry", "bury", "barry"], "bury"),
@@ -148,7 +148,7 @@ export const ks2Year4EnglishPreTest = definePaper("pre", ({ text, single, gaps, 
   pronoun("Ann and I are friends and ", "Ann and I", " often go shopping together.", "we"),
   speech("Let’s go to the park and play football, suggested David.", "Let’s go to the park and play football,", "suggested David."),
   contraction("The bird sat on ___ eggs because ___ cold outside today."),
-  gaps(20, "Add the two missing apostrophes. Type the corrected forms of films and girls. The films plot was so scary that the girls screams filled the room.", [
+  gaps(20, "One film frightened several girls. Add the two missing apostrophes. Type the corrected forms of films and girls. The films plot was so scary that the girls screams filled the room.", [
     { label: "Correct films", correct: "film’s" }, { label: "Correct girls", correct: "girls’" },
   ]),
 ]);
@@ -175,7 +175,7 @@ export const ks2Year4EnglishPostTest = definePaper("post", ({ text, single, gaps
   pronoun("Joe and Luke play chess because ", "Joe and Luke", " enjoy it.", "they"),
   speech("Who wants ice cream? asked Dad.", "Who wants ice cream?", "asked Dad."),
   contraction("The park has ___ fireworks show tonight because ___ New Year’s Eve."),
-  gaps(20, "Add the two missing apostrophes. Type the corrected forms of shows and girls. The TV shows plot was so funny that the girls laughter filled the room.", [
+  gaps(20, "One TV show amused several girls. Add the two missing apostrophes. Type the corrected forms of shows and girls. The TV shows plot was so funny that the girls laughter filled the room.", [
     { label: "Correct shows", correct: "show’s" }, { label: "Correct girls", correct: "girls’" },
   ]),
 ]);
